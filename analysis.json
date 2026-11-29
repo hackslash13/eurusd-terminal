@@ -1,29 +1,29 @@
 {
   "actionable_rules": {
-    "entry_rules": "Allow price to retrace upward into the 1.09900 to 1.10050 supply zone ahead of or during European session liquidity and enter short on a confirmed 15 minute bearish rejection candle close.",
-    "exit_management": "Close the full position at 1.09250 to capture the exact one to one point five risk to reward ratio and move stop loss to breakeven once price drops below 1.09600.",
-    "invalidation_criteria": "A sustained 1 hour candle close above 1.10300 invalidates this short setup signaling a deeper corrective recovery toward higher resistance levels."
+    "entry_rules": "Allow price to retrace upward into the 1.09680 to 1.09780 supply zone once market liquidity reopens and enter short on a confirmed 15 minute bearish rejection candle close.",
+    "exit_management": "Close the full position at 1.09235 to capture the exact one to one point five risk to reward ratio and move stop loss to breakeven once price drops below 1.09450.",
+    "invalidation_criteria": "A sustained 1 hour candle close above 1.10010 invalidates this short setup signaling a deeper corrective recovery toward higher resistance levels."
   },
   "bias": "Short or Bearish",
-  "date": "November 27, 2026",
-  "entry": "1.09900 to 1.10050",
+  "date": "November 29, 2026",
+  "entry": "1.09680 to 1.09780",
   "fundamental": {
-    "driver_dynamics": "Persistent Federal Reserve rate advantage and US to German yield spreads keep dollar demand supported while European growth headwinds and thin post-holiday liquidity limit sustained euro recovery rallies.",
-    "macro_environment": "EURUSD trades near 1.0978 after edging higher from recent lows around 1.0960 while remaining under broader bearish pressure as US rate expectations and yield differentials support the US dollar against sluggish Eurozone growth."
+    "driver_dynamics": "Divergent interest rate expectations and firm US yields keep dollar demand elevated even as hawkish European Central Bank rate rhetoric and oversold daily momentum limit immediate breakdown speed ahead of upcoming US and Eurozone data.",
+    "macro_environment": "EURUSD holds near 1.09480 into the weekend under persistent downward pressure as resilient US economic data and wider US to German yield differentials support the US dollar while Eurozone growth and energy headwinds weigh on the single currency."
   },
   "rrr": "1 to 1.5",
   "setup_type": "Overhead Supply Rejection and Intraday Bearish Continuation",
-  "sl": "1.10300",
+  "sl": "1.10010",
   "symbol": "EURUSD",
   "technical_top_down": {
-    "d1": "Daily timeframe remains firmly bearish below major moving averages and below the broken 1.1000 zone with sellers retaining macro control toward lower support levels.",
-    "h1": "1 hour price action reflects a modest corrective bounce toward 1.0978 while remaining beneath local supply zones and key resistance barriers.",
-    "h4": "The 4 hour chart shows a broader sequence of lower highs and lower lows below overhead supply near 1.1000 despite short-term corrective stabilization.",
-    "m15": "The 15 minute execution chart displays intraday upward drift into a micro supply cluster ahead of European session liquidity ready for bearish rejection."
+    "d1": "Daily timeframe remains firmly bearish below major moving averages and below the broken 1.1000 psychological level with sellers retaining structural control toward multi-year support near 1.08800.",
+    "h1": "1 hour price action shows persistent downward structural pressure hovering around 1.09480 with corrective bounces stalling beneath local supply zones.",
+    "h4": "The 4 hour chart reflects a broader sequence of lower highs and lower lows below descending moving average resistance and overhead supply.",
+    "m15": "The 15 minute execution chart displays a minor upward recovery into an immediate micro supply cluster near 1.09680 to 1.09780 ready for bearish rejection once market liquidity reopens."
   },
-  "tp": "1.09250",
+  "tp": "1.09235",
   "trade_grading": {
-    "confluence_rationale": "Strong alignment with broader D1 and H4 bearish structure below the 1.1000 psychological level and US dollar rate advantage combined with an intraday bounce toward 1.0978 into overhead supply near 1.09900 to 1.10050 toward the 1.09250 support zone with a fixed one to one point five risk to reward ratio while accounting for holiday liquidity conditions.",
+    "confluence_rationale": "Strong alignment with broader D1 and H4 bearish structure below key moving averages and the 1.1000 psychological level with spot trading near 1.09480 combined with H1 and M15 retracements into overhead supply near 1.09680 to 1.09780 toward the 1.08800 support zone with a fixed one to one point five risk to reward ratio while accounting for Sunday weekend liquidity closure.",
     "letter_grade": "A",
     "probability_score": "87 percent"
   }
