@@ -1,30 +1,30 @@
 {
   "actionable_rules": {
-    "entry_rules": "Allow price to retrace upward into the 1.09280 to 1.09360 supply zone ahead of or during European session liquidity and enter short on a confirmed 15 minute bearish rejection candle close.",
-    "exit_management": "Close the full position at 1.08880 to capture the exact one to one point five risk to reward ratio and move stop loss to breakeven once price drops below 1.09100.",
-    "invalidation_criteria": "A sustained 1 hour candle close above 1.09540 invalidates this short setup signaling a deeper corrective recovery toward higher resistance levels."
+    "entry_rules": "Allow price to retrace upward into the 1.08950 to 1.09050 supply zone ahead of or during European session liquidity and enter short on a confirmed 15 minute bearish rejection candle close.",
+    "exit_management": "Close the full position at 1.08575 to capture the exact one to one point five risk to reward ratio and move stop loss to breakeven once price drops below 1.08750.",
+    "invalidation_criteria": "A sustained 1 hour candle close above 1.09250 invalidates this short setup signaling a deeper corrective recovery toward higher resistance levels."
   },
   "bias": "Short or Bearish",
-  "date": "November 30, 2026",
-  "entry": "1.09280 to 1.09360",
+  "date": "December 01, 2026",
+  "entry": "1.08950 to 1.09050",
   "fundamental": {
-    "driver_dynamics": "Elevated US interest rate expectations and firm dollar demand continue to weigh on the euro while soft monthly German inflation projections and sluggish European growth cap recovery attempts ahead of major macro support.",
-    "macro_environment": "EURUSD trades near 1.09177 under persistent downward pressure after slipping below 1.09300 toward 1.09100 as markets price in Federal Reserve rate hike expectations and watch preliminary German CPI figures along with European Central Bank commentary."
+    "driver_dynamics": "Divergent monetary policy expectations between the Federal Reserve and the European Central Bank alongside subdued Eurozone growth momentum keep institutional sellers active on relief rallies.",
+    "macro_environment": "EURUSD trades near 1.08881 under persistent downward pressure after breaking below the 1.09000 level as resilient US dollar demand and wider interest rate expectations continue to weigh on the single currency."
   },
   "rrr": "1 to 1.5",
   "setup_type": "Overhead Supply Rejection and Intraday Bearish Continuation",
-  "sl": "1.09540",
+  "sl": "1.09250",
   "symbol": "EURUSD",
   "technical_top_down": {
-    "d1": "Daily timeframe remains firmly bearish below descending moving averages and below broken resistance near 1.10000 with sellers retaining structural control toward the 1.08800 support region.",
-    "h1": "1 hour price action shows persistent downward momentum trading below dynamic moving average resistance around 1.09100 with short-term oscillators showing early relief signs from deeply oversold territory.",
-    "h4": "The 4 hour chart reflects a broader sequence of lower highs and lower lows below descending trendline resistance near 1.09850 and 4 hour moving averages after losing the 1.09300 area.",
-    "m15": "The 15 minute execution chart displays a minor upward recovery bounce from early session lows near 1.09057 back toward former breakdown support around 1.09280 to 1.09360 acting as immediate overhead supply."
+    "d1": "Daily timeframe remains firmly bearish below descending moving averages and below broken support near 1.09000 with sellers retaining structural control.",
+    "h1": "1 hour price action shows persistent downward momentum trading near 1.08881 with short-term recoveries capped beneath overhead supply zones.",
+    "h4": "The 4 hour chart reflects a broader sequence of lower highs and lower lows below descending resistance and recent breakdown levels.",
+    "m15": "The 15 minute execution chart displays intraday swings between 1.08826 and 1.08960 with minor corrective bounces toward overhead supply near 1.08950 to 1.09050 ahead of European session liquidity."
   },
-  "tp": "1.08880",
+  "tp": "1.08575",
   "trade_grading": {
-    "confluence_rationale": "Strong alignment with broader D1 and H4 bearish structure below key moving averages and the 1.0985 to 1.1000 resistance zone with spot trading near 1.09177 after dipping below 1.09300 toward 1.09100 combined with an M15 corrective bounce into immediate overhead supply near 1.09280 to 1.09360 targeting 1.08800 with a fixed one to one point five risk to reward ratio while accounting for oversold momentum slowing near term pace.",
-    "letter_grade": "A",
-    "probability_score": "88 percent"
+    "confluence_rationale": "Strong alignment with broader D1 and H4 bearish trend structure following the drop below 1.09000 with spot trading near 1.08881 after testing down toward 1.08826 combined with intraday H1 and M15 retracements into overhead supply near 1.08950 to 1.09050 for a fixed one to one point five risk to reward ratio.",
+    "letter_grade": "A+",
+    "probability_score": "90 percent"
   }
 }
