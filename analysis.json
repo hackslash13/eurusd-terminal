@@ -1,30 +1,30 @@
 {
   "actionable_rules": {
-    "entry_rules": "Allow price to move into the 1.08740 to 1.08800 supply zone ahead of or during European session liquidity and enter short on a confirmed 15 minute bearish rejection candle close.",
-    "exit_management": "Close the full position at 1.08395 to capture the exact one to one point five risk to reward ratio and move stop loss to breakeven once price drops below 1.08580.",
-    "invalidation_criteria": "A sustained 1 hour candle close above 1.09020 invalidates this short setup signaling a deeper corrective recovery toward higher resistance levels."
+    "entry_rules": "Allow price to retrace upward into the 1.08750 to 1.08850 supply zone ahead of or during London session liquidity and enter short on a confirmed 15 minute bearish rejection candle close while avoiding unconfirmed entries directly into major Federal Reserve rate volatility.",
+    "exit_management": "Close the full position at 1.08350 to capture the exact one to one point five risk to reward ratio and move stop loss to breakeven once price drops below 1.08550.",
+    "invalidation_criteria": "A sustained 1 hour candle close above 1.09100 or a daily close above 1.09190 invalidates this short setup signaling a deeper bullish recovery toward higher resistance levels."
   },
   "bias": "Short or Bearish",
-  "date": "December 08, 2026",
-  "entry": "1.08740 to 1.08800",
+  "date": "December 09, 2026",
+  "entry": "1.08750 to 1.08850",
   "fundamental": {
-    "driver_dynamics": "Although hawkish European Central Bank commentary around sticky energy-driven inflation offers periodic relief bounces, US rate expectations and upcoming US inflation data keep overhead pressure active on EURUSD.",
-    "macro_environment": "EURUSD trades near 1.08684 on December 08, 2026 after bouncing from early week lows near 1.08220 as markets price a 25 basis point Federal Reserve rate hike and watch US CPI inflation later this week while Eurozone inflation eased to 3.7 percent in November and French growth remains soft."
+    "driver_dynamics": "Weak European industrial data including a 2.8 percent monthly drop in German industrial output and 3.7 percent Eurozone inflation weigh on medium-term euro strength while today Federal Reserve decision and Thursday US CPI dictate whether the recovery stalls below overhead supply.",
+    "macro_environment": "EURUSD trades near 1.08640 on December 09, 2026 during a relief bounce off recent 19-month lows near 1.07800 to 1.07890 as markets price a 25 basis point Federal Reserve rate hike today alongside updated economic projections and a 150 basis point rate gap against the European Central Bank."
   },
   "rrr": "1 to 1.5",
-  "setup_type": "Overhead Supply Rejection and Intraday Bearish Continuation",
-  "sl": "1.09020",
+  "setup_type": "Overhead Supply Rejection and Relief Bounce Fade",
+  "sl": "1.09100",
   "symbol": "EURUSD",
   "technical_top_down": {
-    "d1": "Daily timeframe maintains a broader bearish structure below descending moving averages and the 100 day simple moving average despite a corrective bounce off recent lows near 1.08200.",
-    "h1": "1 hour price action reflects an intraday rebound toward 1.08750 followed by pullbacks toward 1.08610 to 1.08680 as short-term momentum tests overhead resistance.",
-    "h4": "The 4 hour chart shows a recovery wave pressing into prior breakdown and supply territory around 1.08740 to 1.08900 within a wider corrective sequence.",
-    "m15": "The 15 minute execution chart shows choppy intraday swings between 1.08610 and 1.08756 with corrective pushes toward immediate supply near 1.08740 to 1.08800 ahead of European session liquidity."
+    "d1": "Daily timeframe maintains a broader bearish trend below descending moving averages and beneath key resistance near 1.08850 to 1.09190 despite a corrective bounce off lows near 1.07800 to 1.07890.",
+    "h1": "1 hour price action reflects range-bound consolidation between roughly 1.08585 and 1.08710 as short-term buyers test overhead supply ahead of European and US session catalysts.",
+    "h4": "The 4 hour chart shows a corrective recovery wave pressing into prior breakdown and supply territory around 1.08750 to 1.08900 within a wider bearish sequence.",
+    "m15": "The 15 minute execution chart shows tight intraday swings around 1.08585 to 1.08688 with corrective bounce potential into immediate supply near 1.08750 to 1.08850 ahead of London session liquidity."
   },
-  "tp": "1.08395",
+  "tp": "1.08350",
   "trade_grading": {
-    "confluence_rationale": "Alignment with broader D1 bearish trend structure below the 100 day moving average with spot trading near 1.08684 after rebounding from early week lows near 1.08220 combined with full market pricing of a 25 basis point Federal Reserve rate hike and upcoming US CPI data supporting dollar strength while European growth headwinds cap rallies into an M15 supply zone near 1.08740 to 1.08800 for a fixed one to one point five risk to reward ratio.",
+    "confluence_rationale": "Alignment with broader D1 bearish structure below descending moving averages and the 1.09190 resistance barrier as EURUSD trades near 1.08640 following a relief bounce off recent multi-month lows near 1.07800 to 1.07890 combined with a heavily priced 25 basis point Federal Reserve rate hike today, a 150 basis point rate spread with the European Central Bank, and weak German industrial output down 2.8 percent allowing an M15 corrective push into overhead supply near 1.08750 to 1.08850 for a fixed one to one point five risk to reward ratio.",
     "letter_grade": "A",
-    "probability_score": "89 percent"
+    "probability_score": "87 percent"
   }
 }
