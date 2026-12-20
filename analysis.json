@@ -1,29 +1,29 @@
 {
   "actionable_rules": {
-    "entry_rules": "Allow price to retrace upward into the 1.07050 to 1.07220 supply zone ahead of or during European session liquidity and enter short on a confirmed 15 minute bearish rejection candle close while avoiding unconfirmed entries directly into European Central Bank rate announcement spikes.",
-    "exit_management": "Close the full position at 1.06420 to capture the exact one to one point five risk to reward ratio and move stop loss to breakeven once price drops below 1.06750.",
-    "invalidation_criteria": "A sustained 1 hour candle close above 1.07520 invalidates this short setup signaling a deeper corrective recovery toward higher resistance levels."
+    "entry_rules": "Allow price to retrace upward into the 1.07050 to 1.07250 supply zone once market liquidity reopens and enter short on a confirmed 15 minute bearish rejection candle close.",
+    "exit_management": "Close the full position at 1.06475 to capture the exact one to one point five risk to reward ratio and move stop loss to breakeven once price drops below 1.06700.",
+    "invalidation_criteria": "A sustained 1 hour candle close above 1.07600 invalidates this short setup signaling a deeper corrective recovery toward higher resistance levels."
   },
   "bias": "Short or Bearish",
-  "date": "December 17, 2026",
-  "entry": "1.07050 to 1.07220",
+  "date": "December 20, 2026",
+  "entry": "1.07050 to 1.07250",
   "fundamental": {
-    "driver_dynamics": "Broad US dollar strength backed by recent Federal Reserve tightening projections and firmer US retail sales and core PPI continues to pressure EURUSD even as markets anticipate a 25 basis point European Central Bank hike to 2.75 percent and watch whether policymakers signal a pause or tighter financing conditions.",
-    "macro_environment": "EURUSD trades near 1.06804 on December 17, 2026 after falling to fresh cyclical lows near 1.06626 during the prior session as weaker than expected Eurozone December composite PMI at 51.3 and softer German and French business activity weigh on the euro ahead of today European Central Bank rate decision."
+    "driver_dynamics": "Rising energy costs complicate the European Central Bank inflation outlook alongside Eurozone growth uncertainty while Federal Reserve policy support keeps downward pressure active on EURUSD ahead of Sunday evening liquidity reopen.",
+    "macro_environment": "EURUSD closed the week near 1.06735 on December 18, 2026 after pulling back from roughly 1.073045 on December 17 and revisiting lows near 1.06721 on December 16 as US dollar demand and yield differentials continue to outweigh European Central Bank rate expectations."
   },
   "rrr": "1 to 1.5",
-  "setup_type": "Overhead Supply Rejection and Intraday Bearish Continuation",
-  "sl": "1.07520",
+  "setup_type": "Overhead Supply Rejection and Weekly Open Continuation",
+  "sl": "1.07600",
   "symbol": "EURUSD",
   "technical_top_down": {
-    "d1": "Daily timeframe remains firmly bearish below descending moving averages and broken support zones after extending losses from 1.08907 earlier in December toward the 1.06626 to 1.06804 area with daily RSI near low 30s.",
-    "h1": "1 hour price action shows persistent downward structural pressure consolidating near 1.06804 after sliding from above 1.07700 over the past day with overhead supply situated toward 1.07050 to 1.07330.",
-    "h4": "The 4 hour chart reflects a broader sequence of lower highs and lower lows within the dominant downtrend with prior breakdown areas and dynamic resistance capping relief rallies.",
-    "m15": "The 15 minute execution chart displays intraday stabilization around 1.06626 to 1.06880 with corrective bounce potential into immediate supply near 1.07050 to 1.07220 ahead of European session liquidity and ECB event volatility."
+    "d1": "Daily timeframe remains firmly bearish below descending moving averages and multi week breakdown zones after declining from roughly 1.08907 earlier in December toward the 1.06735 close.",
+    "h1": "1 hour price action shows persistent downward pressure sliding from near 1.073045 to 1.06735 with relief bounces capped beneath dynamic resistance.",
+    "h4": "The 4 hour chart reflects lower highs and lower lows with overhead supply situated near 1.07050 to 1.07600 capping recovery attempts.",
+    "m15": "The 15 minute execution chart displays weekend market closure around 1.06735 with corrective bounce potential into immediate supply near 1.07050 to 1.07250 once liquidity resumes."
   },
-  "tp": "1.06420",
+  "tp": "1.06475",
   "trade_grading": {
-    "confluence_rationale": "Strong alignment with broader D1 and H4 bearish structure below descending moving averages and broken support levels with EURUSD trading near 1.06804 after sliding to a fresh 2026 low near 1.06626 on December 16, 2026 combined with softer Eurozone composite PMI at 51.3 and weak German and French PMIs weighing on the euro against firm US dollar demand and Federal Reserve rate expectations ahead of today European Central Bank policy decision allowing an M15 corrective bounce into overhead supply near 1.07050 to 1.07220 for a fixed one to one point five risk to reward ratio.",
+    "confluence_rationale": "Strong alignment with broader D1 and H4 bearish structure as EURUSD ended the week near 1.06735 after sliding from 1.073045 on December 17 and testing lows near 1.06721 on December 16 combined with Federal Reserve rate support, energy driven inflation risks, and an M15 retracement into overhead supply near 1.07050 to 1.07250 for a fixed one to one point five risk to reward ratio while noting Sunday market liquidity closure.",
     "letter_grade": "A",
     "probability_score": "89 percent"
   }
