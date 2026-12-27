@@ -1,29 +1,29 @@
 {
   "actionable_rules": {
-    "entry_rules": "Allow price to retrace upward into the 1.07350 to 1.07450 supply zone once market liquidity reopens after the Christmas break and enter short on a confirmed 15 minute bearish rejection candle close.",
+    "entry_rules": "Allow price to retrace upward into the 1.07350 to 1.07450 supply zone once market liquidity reopens and enter short on a confirmed 15 minute bearish rejection candle close.",
     "exit_management": "Close the full position at 1.06800 to capture the exact one to one point five risk to reward ratio and move stop loss to breakeven once price drops below 1.07050.",
     "invalidation_criteria": "A sustained 1 hour candle close above 1.07750 invalidates this short setup signaling a deeper corrective recovery toward higher resistance levels."
   },
   "bias": "Short or Bearish",
-  "date": "December 25, 2026",
+  "date": "December 27, 2026",
   "entry": "1.07350 to 1.07450",
   "fundamental": {
-    "driver_dynamics": "Divergent interest rate expectations for 2027, Eurozone industrial weakness, energy price uncertainty, and thin holiday liquidity keep downward pressure active on EURUSD once full institutional liquidity returns.",
-    "macro_environment": "EURUSD holds near 1.07101 on Christmas Day December 25, 2026 after trading between 1.06720 and 1.07173 during the prior session as US dollar profit-taking and in-line US data briefly lifted the pair while Federal Reserve rate expectations and elevated US Treasury yields keep the broader backdrop pressured."
+    "driver_dynamics": "Divergent interest rate expectations between a restrictive Federal Reserve stance and a less aggressive European Central Bank outlook alongside thin year-end liquidity keep overhead pressure active on EURUSD ahead of the weekly reopen.",
+    "macro_environment": "EURUSD holds near 1.07101 on Sunday December 27, 2026 after trading between 1.06670 and 1.07101 during the holiday-shortened week as US dollar demand and yield differentials continue to outweigh intermittent European relief bounces."
   },
   "rrr": "1 to 1.5",
-  "setup_type": "Overhead Supply Rejection and Holiday Liquidity Continuation",
+  "setup_type": "Overhead Supply Rejection and Weekend Liquidity Continuation",
   "sl": "1.07750",
   "symbol": "EURUSD",
   "technical_top_down": {
-    "d1": "Daily timeframe maintains a broader bearish trend below descending moving averages and key trendline resistance near 1.07700 despite a short term recovery off the 1.06670 to 1.06720 support zone.",
-    "h1": "1 hour price action shows a rebound toward 1.07101 after lifting from 1.06729 with short term buyers facing resistance ahead of prior swing highs.",
+    "d1": "Daily timeframe maintains a broader bearish structure below descending moving averages and broken December support levels after sliding from above 1.08900 earlier in the month toward the 1.07101 level.",
+    "h1": "1 hour price action shows a rebound from 1.06730 toward 1.07101 with buyers approaching dynamic resistance ahead of prior swing highs.",
     "h4": "The 4 hour chart reflects a corrective bounce inside a wider bearish sequence with overhead supply situated near 1.07350 to 1.07750 capping upside follow-through.",
-    "m15": "The 15 minute execution chart displays holiday market closure around 1.07101 with corrective bounce potential into immediate supply near 1.07350 to 1.07450 once liquidity reopens."
+    "m15": "The 15 minute execution chart displays Sunday market closure around 1.07101 with corrective bounce potential into immediate supply near 1.07350 to 1.07450 once liquidity reopens."
   },
   "tp": "1.06800",
   "trade_grading": {
-    "confluence_rationale": "Strong alignment with broader D1 bearish structure below descending moving averages and key resistance near 1.07700 as EURUSD holds near 1.07101 after rebounding from 1.06670 earlier in the week combined with Federal Reserve versus European Central Bank policy divergence, elevated US Treasury yields, Eurozone industrial headwinds, and Christmas holiday market closure allowing an M15 retracement into overhead supply near 1.07350 to 1.07450 for a fixed one to one point five risk to reward ratio.",
+    "confluence_rationale": "Strong alignment with broader D1 bearish structure below descending moving averages and prior December breakdown zones with EURUSD holding near 1.07101 after rebounding from 1.06670 to 1.06730 earlier in the holiday week combined with monetary policy divergence favoring Federal Reserve rate expectations over the European Central Bank and an M15 retracement into overhead supply near 1.07350 to 1.07450 for a fixed one to one point five risk to reward ratio while noting Sunday market liquidity closure.",
     "letter_grade": "A",
     "probability_score": "87 percent"
   }
